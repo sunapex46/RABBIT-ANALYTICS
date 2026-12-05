@@ -1,1 +1,0 @@
-function movingAverage(a,lookup,w){return a.map(r=>{let v=[];for(let k=0;k<w;k++){let x=lookup.get(iso(new Date(Date.parse(r.date)-k*day)));if(x===undefined)return null;v.push(x)}return mean(v)})}
