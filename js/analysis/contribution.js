@@ -1,0 +1,1 @@
+function contribution(M,N,Q,P){return {dc:(N-M)*(P+Q)/2,dp:(P-Q)*(N+M)/2}}

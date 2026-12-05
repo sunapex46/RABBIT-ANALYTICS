@@ -1,0 +1,1 @@
+function aggregate(){let map=new Map();for(let r of records){let a=map.get(r.date)||{date:r.date,amount:0,count:0};a.amount+=r.amount;a.count+=r.count;map.set(r.date,a)}return [...map.values()].sort((a,b)=>a.date.localeCompare(b.date))}
